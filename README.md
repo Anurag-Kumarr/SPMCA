@@ -1,8 +1,8 @@
 
-# CA Portal
+# CA
 
 ## Project Overview
-CA Portal is a web-based platform designed for Chartered Accountancy students.
+CA is a web-based platform designed for Chartered Accountancy students.
 
 ## Objectives
 - Provide student login and registration.
